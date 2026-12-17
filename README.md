@@ -44,7 +44,7 @@ Building projects, exploring new technologies, and continuously improving my pro
 
 ## Connect With Me
 
-- GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
+- GitHub: [@vedha2258-bot](https://github.com/YOUR_USERNAME)
 
 ---
 
