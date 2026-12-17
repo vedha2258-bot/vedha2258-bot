@@ -1,28 +1,55 @@
-# Hi, I'm Vedak! 👋
 
-🎓 Computer Science Engineering Student | Aspiring Software Developer
+<div align="center">
 
-I'm a CSE student interested in technology, programming, and software development. I enjoy learning new skills and building projects that help me gain practical experience.
+# Hi, I'm Vedha 👋
 
-💻 About Me
-- Currently pursuing Engineering in Computer Science.
-- Interested in software development and programming.
-- Enjoy exploring new technologies.
-- Always eager to learn and improve my skills.
+### Aspiring Software Developer | Technology Enthusiast
 
-🛠️ Technical Interests
-- Programming
-- Web Development
-- Data Structures and Algorithms
-- Software Engineering
+Building projects, exploring new technologies, and continuously improving my programming skills.
 
-🚀 Projects
-- Movie Recommendation System – A website that recommends movies based on user-selected genres.
-- Contact Book – A contact management application with prefix-based search.
-- Student Analytics Platform – A smart platform for analyzing student performance.
+![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=blue&style=flat-square)
 
-🎯 Current Goals
-- Strengthen programming skills.
-- Build practical projects.
-- Learn new technologies.
-- Explore open-source contributions.
+</div>
+
+---
+
+## About Me
+
+- 🎓 Passionate about software development and technology.
+- 💻 Interested in programming and problem-solving.
+- 🌱 Currently learning new technologies and development tools.
+- 🚀 Focused on building practical projects and improving my skills.
+
+## Technical Skills
+
+**Programming Languages**
+- Python
+- Java
+- C
+
+**Tools & Technologies**
+- Git
+- GitHub
+- VS Code
+
+## GitHub Statistics
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=github_dark)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=github_dark)
+
+</div>
+
+## Connect With Me
+
+- GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
+
+---
+
+<div align="center">
+
+### "Learning today, building tomorrow."
+
+</div>
